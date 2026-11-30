@@ -2,8 +2,6 @@
 
 A personal finance tracker built with React 19, Vite and React Router. All data stays in the browser (localStorage). No backend, no accounts, nothing leaves the device.
 
-![Dashboard](docs/dashboard.png)
-
 ## Pages
 
 | Route | Page | What it does |
@@ -16,8 +14,6 @@ A personal finance tracker built with React 19, Vite and React Router. All data 
 | `#/reports` | Reports | Six-month income vs spending chart and a category donut chart (SVG, no chart library) |
 | `#/recurring` | Recurring | Weekly or monthly rules, pause and resume, apply due items |
 | `#/settings` | Settings | Currency, light and dark theme, JSON backup export and import, sample data, delete all |
-
-![Reports](docs/reports.png)
 
 ## Run it
 
@@ -47,8 +43,6 @@ src/
 - State lives in one reducer-style store and is written to `localStorage` on every change.
 - Money formatting uses `Intl` with the selected currency.
 - Responsive: the sidebar becomes a horizontal menu on small screens.
-
-![Mobile](docs/mobile.png)
 
 ## Tech stack
 
